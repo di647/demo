@@ -3,3 +3,7 @@ fixed first bug in this file
 fixed second bug int this file
 
 fixed 3rd bug int this file
+
+fixed 4th bug in bug fix branch
+
+fixed 5th bug in bug fix branch
